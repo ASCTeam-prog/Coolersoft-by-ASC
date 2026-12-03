@@ -1,0 +1,29 @@
+VSVersionInfo(
+ffi=FixedFileInfo(
+filevers=(3, 5, 0, 0),
+prodvers=(3, 5, 0, 0),
+mask=0x3f,
+flags=0x0,
+OS=0x40004,
+fileType=0x1,
+subtype=0x0,
+date=(0, 0)
+),
+kids=[
+StringFileInfo(
+[
+StringTable(
+u'041904B0',
+[StringStruct(u'CompanyName', u'ASC Labs'),
+StringStruct(u'FileDescription', u'NEXUS Hardware Control Center — ARGB & PWM Controller'),
+StringStruct(u'FileVersion', u'3.5.0.0'),
+StringStruct(u'InternalName', u'NEXUS_HUB_v35'),
+StringStruct(u'LegalCopyright', u'Copyright © 2026 ASC. All rights reserved.'),
+StringStruct(u'OriginalFilename', u'NEXUS_HUB_v3.5.exe'),
+StringStruct(u'ProductName', u'Coolersoft-by-ASC (NEXUS HUB)'),
+StringStruct(u'ProductVersion', u'3.5.0.0')])
+]
+),
+VarFileInfo([VarStruct(u'Translation',)])
+]
+)
