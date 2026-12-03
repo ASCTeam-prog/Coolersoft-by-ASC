@@ -1,0 +1,2 @@
+при прошивке не забудь указан нужный com порт.
+When flashing, don’t forget to specify the required COM port.
