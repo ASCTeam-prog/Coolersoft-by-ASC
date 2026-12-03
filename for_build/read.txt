@@ -1,0 +1,2 @@
+если хочешь сделать билд сам используй мои версии файлов пожалуйста
+If you want to make the build yourself, please use my file versions.
